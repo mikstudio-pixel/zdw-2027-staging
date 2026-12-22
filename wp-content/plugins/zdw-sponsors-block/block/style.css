@@ -118,3 +118,90 @@
 		max-width: 1430px;
 	}
 }
+
+.zdw-sponsors.zdw-partners .zdw-sponsors__section {
+	display: grid;
+	grid-template-columns: 34% 1fr;
+	align-items: center;
+	gap: 3%;
+	margin: 0;
+	padding-block: 42px;
+}
+
+.zdw-sponsors.zdw-partners .zdw-sponsors__title {
+	margin: 0;
+	font-size: clamp(22px, 2vw, 32px);
+	line-height: 1.12;
+	text-wrap: balance;
+}
+
+.zdw-sponsors.zdw-partners .zdw-sponsors__logos {
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	gap: 3vw;
+}
+
+.zdw-sponsors.zdw-partners .zdw-sponsors__section--poradatele .zdw-sponsors__logos {
+	grid-template-columns: 1fr 1fr;
+}
+
+.zdw-sponsors.zdw-partners .zdw-sponsors__logo {
+	max-width: none;
+	display: block;
+}
+
+.zdw-sponsors.zdw-partners .zdw-sponsors__image {
+	width: 100%;
+	height: 78px;
+	object-fit: contain;
+	object-position: left center;
+}
+
+.zdw-sponsors.zdw-partners :is(.zdw-sponsors__section--mobilita, .zdw-sponsors__section--generalni_medialni_partner) .zdw-sponsors__logo {
+	grid-column: span 2;
+	max-width: 250px;
+}
+
+.zdw-sponsors.zdw-partners .zdw-sponsors__section--hlavni_medialni_partneri .zdw-sponsors__logo + .zdw-sponsors__logo {
+	max-width: 140px;
+}
+
+@media (min-width: 851px) {
+	.zdw-sponsors.zdw-partners .zdw-sponsors__section {
+		align-items: start;
+	}
+
+	.zdw-sponsors.zdw-partners .zdw-sponsors__title {
+		text-box-trim: trim-start;
+		text-box-edge: cap alphabetic;
+	}
+
+	.zdw-sponsors.zdw-partners .zdw-sponsors__image {
+		height: auto;
+		max-height: 78px;
+	}
+}
+
+@media (max-width: 850px) {
+	.zdw-sponsors.zdw-partners .zdw-sponsors__section {
+		display: block;
+		padding-block: 28px 34px;
+	}
+
+	.zdw-sponsors.zdw-partners .zdw-sponsors__title {
+		margin-bottom: 26px;
+	}
+
+	.zdw-sponsors.zdw-partners .zdw-sponsors__logos {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+		gap: 26px 30px;
+	}
+
+	.zdw-sponsors.zdw-partners .zdw-sponsors__image {
+		height: 54px;
+	}
+}
+
+.zdw-partners:lang(cs) :is(.zdw-sponsors__section--festival_vznika_za_podpory, .zdw-sponsors__section--garant_bid) .zdw-sponsors__title {
+	max-inline-size: 9em;
+}

@@ -410,3 +410,7 @@ body.zdw-oc-preview footer.footer .container {
 :is(body.page-id-193, body.page-id-995) main > .wp-block-group.has-zdw-background-color {
 	background-color: #ebebeb !important;
 }
+
+:is(body.page-id-10204, body.page-id-10206) main .wp-block-group:has(.cb-carousel-block) {
+	padding-bottom: clamp(24px, 3vw, 48px);
+}
